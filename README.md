@@ -2,9 +2,9 @@ i build the layer after the first model call: routing and fallbacks, evals, docu
 
 <img align="left" width="406" src="assets/slop.svg" alt="ai slop findings per 1,000 lines, 15 ai coding tools" />
 
-**21 prs merged upstream**, all maintainer-reviewed, in [expensify](https://github.com/Expensify/App/pull/87128), [github cli](https://github.com/cli/cli/pull/12846), [gemini cli](https://github.com/google-gemini/gemini-cli/pull/16965), [cal.com](https://github.com/calcom/cal.com/pulls?q=is%3Apr+author%3Ayuvrajangadsingh+is%3Amerged) and [stitch-skills](https://github.com/google-labs-code/stitch-skills/pull/42). [full index](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuvrajangadsingh+-user%3Ayuvrajangadsingh&type=pullrequests)
+**25 prs merged upstream**, all maintainer-reviewed, in [expensify](https://github.com/Expensify/App/pull/87128), [openai codex](https://github.com/openai/codex/pulls?q=is%3Apr+author%3Ayuvrajangadsingh+is%3Amerged), [github cli](https://github.com/cli/cli/pull/12846), [gemini cli](https://github.com/google-gemini/gemini-cli/pull/16965), [cal.com](https://github.com/calcom/cal.com/pulls?q=is%3Apr+author%3Ayuvrajangadsingh+is%3Amerged) and [stitch-skills](https://github.com/google-labs-code/stitch-skills/pull/42). [full index](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuvrajangadsingh+-user%3Ayuvrajangadsingh+-repo%3Ajaywcjlove%2Fawesome-mac+-repo%3Aigorsyrbu%2Fawesome-arc-alternatives&type=pullrequests)
 
-**3,559 npm downloads/month** across the clis. latest is [brandmd v0.18.7](https://github.com/yuvrajangadsingh/brandmd/releases): tailwind's rounded-full no longer prints as a 33-million-pixel button radius.
+**4,589 npm downloads/month** across the clis. latest is [vibecheck v1.22.0](https://github.com/yuvrajangadsingh/vibecheck/releases/tag/v1.22.0): `vibecheck site <url>` checks a live site for ai-built tells. [brandmd](https://github.com/yuvrajangadsingh/brandmd/releases/tag/v1.0.1) hit 1.0, and its mcp server is in the mcp registry.
 
 15 ai coding tools scanned with [vibecheck](https://github.com/yuvrajangadsingh/vibecheck), 8x between the cleanest and the noisiest. [methodology](assets/)
 
@@ -19,4 +19,4 @@ i also make [blr daily](https://blrdaily.com/), one page of what's on in bengalu
 
 open to dev-tool collabs → [hi@yuvrajangadsingh.com](mailto:hi@yuvrajangadsingh.com) · [portfolio](https://yuvrajangadsingh.com?utm_source=github&utm_medium=profile_readme&utm_campaign=profile_readme) · [linkedin](https://linkedin.com/in/yuvrajangadsingh)
 
-*numbers verified oct 9, 2026.*
+*numbers verified dec 18, 2026.*
