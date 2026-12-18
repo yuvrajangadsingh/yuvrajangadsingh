@@ -1,6 +1,6 @@
 """Draw the slop leaderboard as an animated bar chart.
 
-    python3 assets/make_slop_svg.py assets/leaderboard-2026-08-06.ndjson assets/slop.svg
+    python3 assets/make_slop_svg.py assets/leaderboard-2026-12-18.ndjson assets/slop.svg
 
 The input is the raw output of the vibecheck leaderboard run (one JSON object
 per repo, `density` = findings per 1,000 lines). Regenerate the chart from that
