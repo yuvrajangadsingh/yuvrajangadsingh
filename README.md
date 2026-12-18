@@ -14,6 +14,8 @@ i also make [blr daily](https://blrdaily.com/), one page of what's on in bengalu
 
 [camber](https://www.yuvrajangadsingh.com/camber) is my open-source arc replacement: arc's sidebar, spaces and command bar on chromium, for mac, windows and linux. it imports your arc spaces, and arc stops opening on dec 22
 
+[radif](https://www.yuvrajangadsingh.com/radif) is an unofficial, open-source youtube music app for the mac, with synced lyrics and a notch peek
+
 <br clear="left" />
 <br />
 
