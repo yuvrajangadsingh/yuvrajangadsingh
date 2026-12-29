@@ -3,7 +3,7 @@
     python3 assets/make_slop_svg.py assets/leaderboard-2026-12-18.ndjson assets/slop.svg
 
 The input is the raw output of the vibecheck leaderboard run (one JSON object
-per repo, `density` = findings per 1,000 lines). Regenerate the chart from that
+per repo, `density` = severity-weighted findings per 1,000 lines). Regenerate the chart from that
 file rather than editing the SVG, so the picture can never drift from the
 measurement behind it.
 
@@ -99,7 +99,7 @@ def main(src, out):
             f'  <text class="vl" x="{width - PAD_R}" y="{y}" text-anchor="end">{density:.1f}</text>'
         )
 
-    alt = (f"AI slop findings per 1,000 lines across {len(rows)} AI coding tools: "
+    alt = (f"Severity-weighted AI slop findings per 1,000 lines across {len(rows)} AI coding tools: "
            f"{short(rows[0]['slug'])} cleanest at {rows[0]['density']:.1f}, "
            f"{short(rows[-1]['slug'])} noisiest at {rows[-1]['density']:.1f}")
 
@@ -124,7 +124,7 @@ def main(src, out):
     .tk{{fill:#eaeef2}} .br{{fill:#1a7f37}}
   }}
 </style>
-<text class="ttl" x="{PAD_L}" y="{PAD_T + 14}">ai slop findings per 1,000 lines &#183; {len(rows)} ai coding tools</text>
+<text class="ttl" x="{PAD_L}" y="{PAD_T + 14}">weighted slop findings per 1k lines &#183; {len(rows)} ai tools</text>
 {chr(10).join(parts)}
 </svg>
 """

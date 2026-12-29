@@ -1,6 +1,6 @@
 i build the layer after the first model call: routing and fallbacks, evals, document pipelines, streaming, observability. ai engineer at [august](https://www.meetaugust.ai), health ai that has helped 10M+ people. i ship indie dev tools and contribute upstream.
 
-<img align="left" width="406" src="assets/slop.svg" alt="ai slop findings per 1,000 lines, 15 ai coding tools" />
+<img align="left" width="406" src="assets/slop.svg" alt="severity-weighted ai slop findings per 1,000 lines, 15 ai coding tools" />
 
 **25 prs merged upstream**, all maintainer-reviewed, in [expensify](https://github.com/Expensify/App/pull/87128), [openai codex](https://github.com/openai/codex/pulls?q=is%3Apr+author%3Ayuvrajangadsingh+is%3Amerged), [github cli](https://github.com/cli/cli/pull/12846), [gemini cli](https://github.com/google-gemini/gemini-cli/pull/16965), [cal.com](https://github.com/calcom/cal.com/pulls?q=is%3Apr+author%3Ayuvrajangadsingh+is%3Amerged) and [stitch-skills](https://github.com/google-labs-code/stitch-skills/pull/42). [full index](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ayuvrajangadsingh+-user%3Ayuvrajangadsingh+-repo%3Ajaywcjlove%2Fawesome-mac+-repo%3Aigorsyrbu%2Fawesome-arc-alternatives&type=pullrequests)
 
